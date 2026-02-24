@@ -1,0 +1,5 @@
+boto3
+faiss-cpu
+numpy
+pypdf
+python-dotenv
