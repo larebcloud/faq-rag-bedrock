@@ -1,3 +1,8 @@
+![Python](https://img.shields.io/badge/Python-3.10-blue)
+![AWS](https://img.shields.io/badge/AWS-Bedrock-orange)
+![Status](https://img.shields.io/badge/Project-Active-brightgreen)
+
+
 🚀 FAQ RAG System using AWS Bedrock
 
 An intelligent Retrieval-Augmented Generation (RAG) system built using AWS Bedrock that answers user queries based on custom FAQ documents.
@@ -95,6 +100,18 @@ python app.py
 - Add UI using Streamlit
 - Add logging & monitoring
 - Implement hybrid search
+
+
+---
+
+## 🎥 Demo
+
+Sample Query:
+> What is your refund policy?
+
+Generated Response:
+> Our refund policy allows customers to request refunds within 30 days...
+
 
 ---
 
